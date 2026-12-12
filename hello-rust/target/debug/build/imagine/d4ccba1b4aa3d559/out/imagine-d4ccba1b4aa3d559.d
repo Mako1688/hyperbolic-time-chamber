@@ -1,0 +1,11 @@
+C:\Dev\hyperbolic-time-chamber\hello-rust\target\debug\build\imagine/d4ccba1b4aa3d559\out\imagine-d4ccba1b4aa3d559.d: C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\lib.rs C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\pixel_formats.rs C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\bitmaps.rs C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\png.rs C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\png\zlib.rs C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\png\zlib\inflate.rs C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\png\filtering.rs
+
+C:\Dev\hyperbolic-time-chamber\hello-rust\target\debug\build\imagine/d4ccba1b4aa3d559\out\libimagine-d4ccba1b4aa3d559.rmeta: C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\lib.rs C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\pixel_formats.rs C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\bitmaps.rs C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\png.rs C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\png\zlib.rs C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\png\zlib\inflate.rs C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\png\filtering.rs
+
+C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\lib.rs:
+C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\pixel_formats.rs:
+C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\bitmaps.rs:
+C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\png.rs:
+C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\png\zlib.rs:
+C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\png\zlib\inflate.rs:
+C:\Users\marco\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\imagine-0.0.5\src\png\filtering.rs:

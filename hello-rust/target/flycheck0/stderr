@@ -1,1 +1,11 @@
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.01s
+    Checking hello-rust v0.1.0 (C:\Dev\hyperbolic-time-chamber\hello-rust)
+warning: unused dependency `ogl33`
+ --> Cargo.toml:9:1
+  |
+9 | ogl33 = { version = "0.2.0", features = ["debug_error_checks"]}
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `ogl33`
+warning: `hello-rust` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
